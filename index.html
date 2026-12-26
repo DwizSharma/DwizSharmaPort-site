@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dwiz Sharma — Software Developer</title>
+<meta name="description" content="Dwiz Sharma — software developer building real-time systems and thoughtful digital products.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23000'/><path d='M7 9l8 7-8 7M17 23h9' stroke='%23ffb347' stroke-width='3' fill='none'/></svg>">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot"><pre id="bootlog"></pre><div class="bar"><i></i></div></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette"></div>
+<header>
+  <a href="#s-hero" class="logo">DWIZ<b>_</b></a>
+  <p class="motto">For systems that react in real time.<br>Built to be explored.</p>
+  <nav><a href="#s-arenax">Projects</a><a href="#s-skills">Skills</a><a href="#s-contact">Contact</a><button id="soundBtn" aria-pressed="false">♪ Off</button><button id="termBtn">&gt;_ Terminal</button></nav>
+</header>
+<div id="rail"></div>
+<div id="ticker" aria-hidden="true"><div></div></div>
+<div id="cursor" aria-hidden="true"></div>
+<main id="main"></main>
+<div id="tip"></div>
+<div id="hud" aria-live="polite"></div>
+<div id="wipe" aria-hidden="true"></div>
+<div id="case" data-lenis-prevent class="overlay" hidden role="dialog" aria-modal="true" aria-label="Project details"><div class="sheet"></div></div>
+<div id="term" data-lenis-prevent hidden role="dialog" aria-label="Terminal"><div class="th"><span>dwiz@portfolio: ~</span><button aria-label="Close terminal">✕</button></div><div id="tout"></div><label>$ <input id="tin" autocomplete="off" spellcheck="false" aria-label="Terminal command"></label></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
